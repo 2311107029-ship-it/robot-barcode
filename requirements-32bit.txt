@@ -1,0 +1,15 @@
+# ---------------------------------------------------------------------------
+# Dependensi untuk Raspberry Pi OS 32-bit (armv7l) - TANPA ultralytics/PyTorch.
+# (PyTorch tidak tersedia untuk ARM 32-bit, jadi requirements.txt tidak bisa dipakai.)
+#
+# CARA YANG DISARANKAN: tidak perlu pip sama sekali. Pasang lewat apt:
+#     sudo apt install -y python3-opencv python3-numpy python3-rpi.gpio
+# lalu buat venv dengan  python3 -m venv --system-site-packages .venv
+#
+# File ini hanya untuk jalur alternatif (mis. OpenCV apt terlalu tua dan Anda
+# ingin versi lebih baru dari piwheels). Gunakan di venv TANPA --system-site-packages:
+#     pip install -r requirements-32bit.txt
+# ---------------------------------------------------------------------------
+numpy
+opencv-python-headless
+RPi.GPIO>=0.7.1
